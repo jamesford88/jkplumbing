@@ -69,21 +69,40 @@
 
   <main id="main">
     <section class="hero" id="top">
-      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-bg" aria-hidden="true">
+        <svg class="hero-drop" viewBox="0 0 200 260">
+          <defs>
+            <linearGradient id="dropFill" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5fd3ff"/>
+              <stop offset="1" stop-color="#04aeec" stop-opacity="0.15"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="100" cy="238" rx="92" ry="16" class="ring"/>
+          <ellipse cx="100" cy="238" rx="62" ry="10" class="ring"/>
+          <path d="M100 8C126 52 168 96 168 148a68 68 0 0 1-136 0C32 96 74 52 100 8z" fill="url(#dropFill)"/>
+          <path d="M70 142a32 32 0 0 0 22 38" class="shine"/>
+        </svg>
+      </div>
       <div class="container hero-inner">
         <div class="hero-copy">
           <p class="pill"><span class="dot" aria-hidden="true"></span> Local plumber in Sunbury, VIC 3429</p>
           <h1>Sunbury's <span class="accent">friendly</span> local plumber</h1>
           <p class="lede">From a dripping tap to a full bathroom renovation, you deal directly with the plumber who does the work. Clear quotes, tidy work, no call centres.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="#contact">Get a free quote
+            <a class="btn btn-primary btn-lg" href="#contact"><span class="show-lg">Get a free quote</span><span class="show-sm">Free quote</span>
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
             <a class="btn btn-outline-light btn-lg" href="tel:+614XXXXXXXX">
               <svg aria-hidden="true" viewBox="0 0 24 24" class="fill"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
-              Call <mark class="todo">04XX XXX XXX</mark>
+              <span class="show-lg">Call <mark class="todo">04XX XXX XXX</mark></span>
+              <span class="show-sm">Call now</span>
             </a>
           </div>
+          <ul class="hero-proof">
+            <li>Owner-operated</li>
+            <li>Upfront quotes</li>
+            <li>Sunbury local</li>
+          </ul>
         </div>
 
         <aside class="hero-card" aria-label="Why choose J&amp;K Plumbing">

@@ -83,9 +83,21 @@ form.addEventListener("submit", async (event) => {
   }
 });
 
-// Gentle fade-in as sections scroll into view.
-if ("IntersectionObserver" in window) {
-  document.documentElement.classList.add("js");
+document.documentElement.classList.add("js");
+
+// Phones: show the sticky call bar only once the hero buttons are off screen.
+const callBar = document.querySelector(".mobile-call");
+const heroActions = document.querySelector(".hero-actions");
+if ("IntersectionObserver" in window && callBar && heroActions) {
+  new IntersectionObserver(([entry]) => {
+    callBar.classList.toggle("show", !entry.isIntersecting);
+  }).observe(heroActions);
+} else if (callBar) {
+  callBar.classList.add("show");
+}
+
+// Gentle fade-in as sections scroll into view (larger screens only).
+if ("IntersectionObserver" in window && window.matchMedia("(min-width: 641px)").matches) {
   const items = document.querySelectorAll(".service-card, .steps li, .work-tile, .review-card, .area-card, .section-head");
   const observer = new IntersectionObserver((entries) => {
     for (const entry of entries) {

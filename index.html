@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>J&amp;K Plumbing | Local Plumber in Sunbury, VIC</title>
   <meta name="description" content="J&amp;K Plumbing is a local Sunbury plumber for residential maintenance, bathroom renovations, gas and water rough-ins, and water main and sprinkler repairs.">
-  <meta name="theme-color" content="#3d366a">
+  <meta name="theme-color" content="#2a2550">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta property="og:type" content="website">
@@ -13,6 +13,9 @@
   <meta property="og:description" content="Residential plumbing, bathroom renovations, gas and water rough-ins, and water main repairs in Sunbury and surrounds.">
   <meta property="og:image" content="assets/logo.png">
   <meta property="og:locale" content="en_AU">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -35,6 +38,15 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Servicing Sunbury &amp; surrounds</span>
+      <span class="topbar-sep" aria-hidden="true">·</span>
+      <span>Plumbing licence <mark class="todo">XXXXX</mark></span>
+      <a class="topbar-fb" href="https://www.facebook.com/100054643305610" rel="noopener" target="_blank">Facebook</a>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="J&amp;K Plumbing home">
@@ -43,48 +55,84 @@
       </a>
       <nav class="site-nav" aria-label="Main">
         <a href="#services">Services</a>
-        <a href="#why-us">Why us</a>
-        <a href="#work">Recent work</a>
+        <a href="#how">How it works</a>
+        <a href="#work">Our work</a>
         <a href="#area">Service area</a>
         <a href="#contact">Contact</a>
       </nav>
-      <!-- PHONE: replace both the href and the visible number -->
+      <!-- PHONE: replace every tel: link and visible number -->
       <a class="btn btn-call header-call" href="tel:+614XXXXXXXX">
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
-        <span class="call-label">Call <mark class="todo">04XX XXX XXX</mark></span>
+        <span class="call-label"><mark class="todo">04XX XXX XXX</mark></span>
       </a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Local plumber · Sunbury, VIC 3429</p>
-          <h1>Reliable plumbing for Sunbury homes</h1>
-          <p class="lede">From a dripping tap to a full bathroom renovation, J&amp;K Plumbing is a local, owner-operated business that turns up, explains the job clearly and leaves the place tidy.</p>
+          <p class="pill"><span class="dot" aria-hidden="true"></span> Local plumber in Sunbury, VIC 3429</p>
+          <h1>Sunbury's <span class="accent">friendly</span> local plumber</h1>
+          <p class="lede">From a dripping tap to a full bathroom renovation, you deal directly with the plumber who does the work. Clear quotes, tidy work, no call centres.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Get a free quote</a>
-            <a class="btn btn-ghost" href="tel:+614XXXXXXXX">Call <mark class="todo">04XX XXX XXX</mark></a>
+            <a class="btn btn-primary btn-lg" href="#contact">Get a free quote
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-outline-light btn-lg" href="tel:+614XXXXXXXX">
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="fill"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+              Call <mark class="todo">04XX XXX XXX</mark>
+            </a>
           </div>
-          <ul class="hero-points">
-            <li>Owner-operated</li>
-            <li>Residential specialists</li>
-            <li>Based in Sunbury</li>
-          </ul>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="ripple"></div>
-          <img src="assets/logo.webp" width="248" height="249" alt="">
+
+        <aside class="hero-card" aria-label="Why choose J&amp;K Plumbing">
+          <div class="hero-card-logo">
+            <img src="assets/logo-wide.webp" width="248" height="112" alt="J&amp;K Plumbing logo">
+          </div>
+          <ul class="check-list">
+            <li><strong>Owner-operated</strong><span>You speak to the plumber, not a call centre</span></li>
+            <li><strong>Upfront quotes</strong><span>Know the cost before work starts</span></li>
+            <li><strong>Local to Sunbury</strong><span>Never far from your place</span></li>
+            <li><strong>Licensed plumber</strong><span>Licence no. <mark class="todo">XXXXX</mark></span></li>
+          </ul>
+          <div class="rating">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span><mark class="todo">Google rating to add</mark></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust" aria-label="Highlights">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <div><strong>Licensed &amp; insured</strong><span><mark class="todo">To confirm</mark></span></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <div><strong>Sunbury based</strong><span>Local and nearby</span></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+          <div><strong>Upfront pricing</strong><span>No surprise bills</span></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span>
+          <div><strong>Tidy workmanship</strong><span>We clean up after</span></div>
         </div>
       </div>
     </section>
 
     <section class="section" id="services" aria-labelledby="services-title">
       <div class="container">
-        <p class="eyebrow">What we do</p>
-        <h2 id="services-title">Plumbing services</h2>
-        <p class="section-intro">Residential plumbing work across Sunbury and the surrounding area.</p>
+        <div class="section-head">
+          <p class="eyebrow">Our services</p>
+          <h2 id="services-title">Plumbing for Sunbury homes</h2>
+          <p class="section-intro">Residential plumbing work, big or small. Not sure if we do it? Just ask.</p>
+        </div>
         <div class="service-grid">
           <article class="service-card">
             <div class="icon" aria-hidden="true">
@@ -92,6 +140,7 @@
             </div>
             <h3>General maintenance</h3>
             <p>Leaking taps, running toilets, burst or dripping pipes, and the everyday repairs that keep a home working.</p>
+            <a class="card-link" href="#contact">Get a quote <span aria-hidden="true">→</span></a>
           </article>
           <article class="service-card">
             <div class="icon" aria-hidden="true">
@@ -99,6 +148,7 @@
             </div>
             <h3>Bathroom renovations</h3>
             <p>Plumbing for new and renovated bathrooms, from stripping out old fixtures to fitting off the new ones.</p>
+            <a class="card-link" href="#contact">Get a quote <span aria-hidden="true">→</span></a>
           </article>
           <article class="service-card">
             <div class="icon" aria-hidden="true">
@@ -106,6 +156,7 @@
             </div>
             <h3>Gas &amp; water rough-ins</h3>
             <p>Gas and water rough-ins for new builds, extensions and renovations, ready for the fit-off.</p>
+            <a class="card-link" href="#contact">Get a quote <span aria-hidden="true">→</span></a>
           </article>
           <article class="service-card">
             <div class="icon" aria-hidden="true">
@@ -113,71 +164,111 @@
             </div>
             <h3>Water mains &amp; sprinklers</h3>
             <p>Finding and fixing leaking water mains, and repairing garden sprinkler and irrigation lines.</p>
+            <a class="card-link" href="#contact">Get a quote <span aria-hidden="true">→</span></a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-tint" id="why-us" aria-labelledby="why-title">
-      <div class="container why-inner">
-        <div>
-          <p class="eyebrow">Why J&amp;K Plumbing</p>
-          <h2 id="why-title">A local plumber you deal with directly</h2>
-          <p class="section-intro">When you call J&amp;K Plumbing, you speak to the plumber who will do the work. No call centres, no surprises.</p>
+    <section class="section section-tint" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">Sorted in three simple steps</h2>
         </div>
-        <ul class="why-list">
+        <ol class="steps">
           <li>
-            <h3>Straight answers</h3>
-            <p>You'll know what the problem is, what it'll take to fix and what it'll cost before work starts.</p>
+            <span class="step-num">1</span>
+            <h3>Get in touch</h3>
+            <p>Call or send a quick enquiry with what's going on. Photos help.</p>
           </li>
           <li>
-            <h3>Turns up when promised</h3>
-            <p>Your time matters. We give you an arrival window and keep you posted if anything changes.</p>
+            <span class="step-num">2</span>
+            <h3>Clear quote</h3>
+            <p>We explain the problem, the fix and the cost before any work starts.</p>
           </li>
           <li>
-            <h3>Tidy, careful work</h3>
-            <p>We treat your home with respect and clean up when the job is done.</p>
+            <span class="step-num">3</span>
+            <h3>Job done right</h3>
+            <p>We turn up when promised, do tidy work and clean up after.</p>
           </li>
-          <li>
-            <h3>Local to Sunbury</h3>
-            <p>Based right here in Sunbury, so we're never far away.</p>
-          </li>
-        </ul>
+        </ol>
       </div>
     </section>
 
     <section class="section" id="work" aria-labelledby="work-title">
       <div class="container">
-        <p class="eyebrow">Recent work</p>
-        <h2 id="work-title">Recent jobs</h2>
-        <p class="section-intro"><mark class="todo">To add: 3–6 photos of recent jobs (e.g. from the Facebook page)</mark></p>
+        <div class="section-head">
+          <p class="eyebrow">Our work</p>
+          <h2 id="work-title">Recent jobs around Sunbury</h2>
+          <p class="section-intro"><mark class="todo">To add: 3–6 photos of recent jobs (e.g. from the Facebook page)</mark></p>
+        </div>
         <div class="work-grid">
-          <div class="work-tile"><mark class="todo">Photo 1</mark></div>
-          <div class="work-tile"><mark class="todo">Photo 2</mark></div>
-          <div class="work-tile"><mark class="todo">Photo 3</mark></div>
+          <figure class="work-tile"><div class="work-ph"><mark class="todo">Photo 1</mark></div><figcaption>Bathroom renovation</figcaption></figure>
+          <figure class="work-tile"><div class="work-ph"><mark class="todo">Photo 2</mark></div><figcaption>Gas &amp; water rough-in</figcaption></figure>
+          <figure class="work-tile"><div class="work-ph"><mark class="todo">Photo 3</mark></div><figcaption>Water main repair</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <section class="section section-tint" id="area" aria-labelledby="area-title">
+    <section class="section section-tint" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Reviews</p>
+          <h2 id="reviews-title">What locals say</h2>
+        </div>
+        <div class="review-grid">
+          <figure class="review-card">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <blockquote><mark class="todo">A real customer review goes here.</mark></blockquote>
+            <figcaption><mark class="todo">Name, suburb</mark></figcaption>
+          </figure>
+          <figure class="review-card">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <blockquote><mark class="todo">A real customer review goes here.</mark></blockquote>
+            <figcaption><mark class="todo">Name, suburb</mark></figcaption>
+          </figure>
+          <figure class="review-card">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <blockquote><mark class="todo">A real customer review goes here.</mark></blockquote>
+            <figcaption><mark class="todo">Name, suburb</mark></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="area" aria-labelledby="area-title">
       <div class="container area-inner">
         <div>
           <p class="eyebrow">Service area</p>
           <h2 id="area-title">Sunbury and surrounds</h2>
           <p class="section-intro">Based in Sunbury, VIC 3429, and working across nearby suburbs and towns. Not sure if you're in the area? Just ask.</p>
         </div>
-        <div>
+        <div class="area-card">
           <!-- SERVICE AREA: confirm this list with the business -->
           <p class="todo-note"><mark class="todo">To confirm: which suburbs does J&amp;K Plumbing cover?</mark></p>
-          <ul class="area-list todo-list">
-          <li>Sunbury</li>
-          <li>Diggers Rest</li>
-          <li>Riddells Creek</li>
-          <li>Bulla</li>
-          <li>Gisborne</li>
-          <li>Wildwood</li>
+          <ul class="area-list">
+            <li>Sunbury</li>
+            <li>Diggers Rest</li>
+            <li>Riddells Creek</li>
+            <li>Bulla</li>
+            <li>Gisborne</li>
+            <li>Wildwood</li>
           </ul>
         </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Got a plumbing problem?</h2>
+          <p>Give us a call. The sooner it's looked at, the cheaper it usually is to fix.</p>
+        </div>
+        <a class="btn btn-white btn-lg" href="tel:+614XXXXXXXX">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="fill"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call <mark class="todo">04XX XXX XXX</mark>
+        </a>
       </div>
     </section>
 
@@ -185,29 +276,26 @@
       <div class="container contact-inner">
         <div class="contact-copy">
           <p class="eyebrow">Get in touch</p>
-          <h2 id="contact-title">Ask for a quote</h2>
+          <h2 id="contact-title">Ask for a free quote</h2>
           <p>Tell us a little about the job and we'll get back to you. For anything urgent, calling is quickest.</p>
           <ul class="contact-details">
             <li>
-              <span class="label">Phone</span>
-              <a href="tel:+614XXXXXXXX"><mark class="todo">04XX XXX XXX</mark></a>
+              <span class="cd-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="fill"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+              <div><span class="label">Phone</span><a href="tel:+614XXXXXXXX"><mark class="todo">04XX XXX XXX</mark></a></div>
             </li>
             <li>
-              <span class="label">Email</span>
-              <a href="mailto:hello@example.com"><mark class="todo">hello@example.com</mark></a>
+              <span class="cd-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+              <div><span class="label">Email</span><a href="mailto:hello@example.com"><mark class="todo">hello@example.com</mark></a></div>
             </li>
             <li>
-              <span class="label">Facebook</span>
-              <a href="https://www.facebook.com/100054643305610" rel="noopener" target="_blank">J&amp;K Plumbing on Facebook</a>
-            </li>
-            <li>
-              <span class="label">Based in</span>
-              <span>Sunbury, VIC 3429</span>
+              <span class="cd-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <div><span class="label">Based in</span><span class="value">Sunbury, VIC 3429</span></div>
             </li>
           </ul>
         </div>
 
         <form class="quote-form" id="quote-form" novalidate>
+          <h3>Request a quote</h3>
           <div class="field">
             <label for="name">Your name</label>
             <input id="name" name="name" type="text" autocomplete="name" required>
@@ -241,7 +329,7 @@
             <label for="company">Company</label>
             <input id="company" name="company" type="text" tabindex="-1" autocomplete="off">
           </div>
-          <button class="btn btn-primary btn-block" type="submit">Send enquiry</button>
+          <button class="btn btn-primary btn-block btn-lg" type="submit">Send enquiry</button>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -249,13 +337,32 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/logo.webp" width="40" height="40" alt="">
-        <span>J&amp;K Plumbing</span>
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo"><img src="assets/logo-wide.webp" width="248" height="112" alt="J&amp;K Plumbing"></div>
+        <p>Local, owner-operated plumbing for homes in Sunbury and surrounds.</p>
       </div>
-      <p>Sunbury, VIC 3429 · ABN 70 683 381 226 · Plumbing licence no. <mark class="todo">XXXXX</mark></p>
-      <p>© <span id="year">2026</span> J&amp;K Plumbing</p>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#services">General maintenance</a></li>
+          <li><a href="#services">Bathroom renovations</a></li>
+          <li><a href="#services">Gas &amp; water rough-ins</a></li>
+          <li><a href="#services">Water mains &amp; sprinklers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+614XXXXXXXX"><mark class="todo">04XX XXX XXX</mark></a></li>
+          <li><a href="mailto:hello@example.com"><mark class="todo">hello@example.com</mark></a></li>
+          <li><a href="https://www.facebook.com/100054643305610" rel="noopener" target="_blank">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> J&amp;K Plumbing · ABN 70 683 381 226 · Plumbing licence <mark class="todo">XXXXX</mark></p>
+      <p>Sunbury, VIC 3429</p>
     </div>
   </footer>
 

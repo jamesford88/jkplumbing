@@ -82,3 +82,18 @@ form.addEventListener("submit", async (event) => {
     button.disabled = false;
   }
 });
+
+// Gentle fade-in as sections scroll into view.
+if ("IntersectionObserver" in window) {
+  document.documentElement.classList.add("js");
+  const items = document.querySelectorAll(".service-card, .steps li, .work-tile, .review-card, .area-card, .section-head");
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in");
+        observer.unobserve(entry.target);
+      }
+    }
+  }, { rootMargin: "0px 0px -40px 0px" });
+  items.forEach((el) => { el.classList.add("reveal"); observer.observe(el); });
+}

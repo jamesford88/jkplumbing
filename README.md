@@ -11,13 +11,15 @@ A one-page website for J&K Plumbing, a local plumber in Sunbury, VIC 3429. It's 
 
 To preview, open `index.html` in a browser.
 
+Text highlighted **yellow** is a placeholder that still needs real details. When you fill one in, remove its `<mark class="todo">` wrapper. For hosting and domain setup, see [HOSTING.md](HOSTING.md).
+
 ## Before going live
 
-- [ ] **Phone number:** replace `04XX XXX XXX` and `tel:+614XXXXXXXX` in `index.html` (4 places)
+- [ ] **Phone number:** replace `04XX XXX XXX` and `tel:+614XXXXXXXX` in `index.html` (the visible numbers are highlighted yellow; also update every `tel:+614XXXXXXXX` link)
 - [ ] **Email:** replace `hello@example.com` in `index.html` and `script.js`
 - [ ] **Quote form:** create a free form endpoint (e.g. Formspree) and put its URL in `formEndpoint` in `script.js`. Until then, the form opens the visitor's email app
-- [ ] **Service area:** confirm the suburb list in the "Service area" section
-- [ ] **Licence:** add the VBA plumbing registration number to the footer
-- [ ] **Photos:** add some recent job photos (e.g. from the Facebook page) for a "Recent work" section
+- [ ] **Service area:** confirm the suburb list in the "Service area" section, then remove the yellow note
+- [ ] **Licence:** add the VBA plumbing registration number in the footer (`XXXXX`)
+- [ ] **Photos:** replace the three yellow tiles in "Recent work" with job photos (save them in `assets/`)
 - [ ] **Reviews:** add real customer reviews if available
-- [ ] **Domain:** buy a domain (e.g. a `.com.au`) and connect it to the host
+- [ ] **Domain:** see [HOSTING.md](HOSTING.md)

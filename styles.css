@@ -208,3 +208,21 @@ input:focus, select:focus, textarea:focus { border-color: var(--blue); outline: 
   }
   .mobile-call svg { width: 20px; height: 20px; fill: currentColor; }
 }
+
+/* Placeholders: yellow marks show text that still needs real details.
+   Remove each <mark class="todo"> once its content is filled in. */
+mark.todo {
+  background: #ffe14d; color: #1f1d33; padding: 0 0.3em; border-radius: 4px;
+  box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
+.todo-note { margin-bottom: 12px; }
+.area-list.todo-list li { outline: 2px dashed #e6c200; outline-offset: 2px; }
+
+.why-list li { border: 1px solid var(--line); border-left: 4px solid var(--blue); }
+
+.work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 32px; }
+.work-tile {
+  aspect-ratio: 4 / 3; border-radius: var(--radius); display: grid; place-items: center;
+  background: #fffbe0; border: 2px dashed #e6c200;
+}
+@media (max-width: 640px) { .work-grid { grid-template-columns: 1fr; } }

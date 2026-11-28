@@ -18,7 +18,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+html { scroll-behavior: smooth; scroll-padding-top: 104px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body {
@@ -82,11 +82,9 @@ svg.fill, .btn-call svg, .mobile-call svg { fill: currentColor; stroke: none; }
   background: #fff;
   border-bottom: 1px solid var(--line);
 }
-.header-inner { display: flex; align-items: center; gap: 28px; min-height: 84px; }
+.header-inner { display: flex; align-items: center; gap: 28px; min-height: 92px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.brand img { width: auto; height: 64px; }
-.brand-name { font-weight: 800; font-size: 1.3rem; color: var(--indigo-deep); letter-spacing: -0.02em; white-space: nowrap; }
-.brand-name span { color: var(--blue); }
+.brand img { width: auto; height: 76px; }
 .site-nav { display: flex; gap: 26px; margin-left: auto; }
 .site-nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; position: relative; }
 .site-nav a::after {
@@ -314,8 +312,7 @@ mark.todo {
 @media (max-width: 640px) {
   .topbar-sep, .topbar-inner > span:nth-child(3) { display: none; }
   .header-inner { min-height: 68px; gap: 12px; }
-  .brand img { height: 52px; }
-  .brand-name { display: none; }
+  .brand img { height: 56px; }
   .call-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .header-call { padding: 12px; border-radius: 50%; }
 

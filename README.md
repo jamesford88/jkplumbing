@@ -20,6 +20,6 @@ Text highlighted **yellow** is a placeholder that still needs real details. When
 - [ ] **Quote form:** create a free form endpoint (e.g. Formspree) and put its URL in `formEndpoint` in `script.js`. Until then, the form opens the visitor's email app
 - [ ] **Service area:** confirm the suburb list in the "Service area" section, then remove the yellow note
 - [ ] **Licence:** add the VBA plumbing registration number in the footer (`XXXXX`)
-- [ ] **Photos:** replace the three yellow tiles in "Recent work" with job photos (save them in `assets/`)
-- [ ] **Reviews:** add real customer reviews if available
+- [ ] **Photos:** replace the sample illustrations in `assets/samples/` with real job photos (keep the same file names, or update the `src` in `index.html`), then delete each "Sample image" tag
+- [ ] **Reviews:** the three reviews are **samples** tagged "Sample review, replace". Swap in real reviews (with the customer's permission, e.g. from Google or Facebook) and delete the tags. Never publish the samples as if they were real: fake reviews break Australian Consumer Law
 - [ ] **Domain:** see [HOSTING.md](HOSTING.md)

@@ -229,11 +229,18 @@ svg.fill, .btn-call svg, .mobile-call svg { fill: currentColor; stroke: none; }
 /* Work */
 .work-grid { display: grid; grid-template-columns: 1.5fr 1fr; grid-template-rows: auto auto; gap: 22px; }
 .work-tile:first-child { grid-row: span 2; display: flex; flex-direction: column; }
-.work-tile:first-child .work-ph, .work-tile:first-child img { flex: 1; aspect-ratio: auto; min-height: 280px; }
 .work-tile { margin: 0; border-radius: var(--radius); overflow: hidden; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
-.work-tile:not(:first-child) .work-ph { aspect-ratio: 16 / 9; }
-.work-ph { aspect-ratio: 4 / 3; display: grid; place-items: center; background: #fffbe0; border-bottom: 2px dashed #e6c200; }
-.work-tile img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+.work-media { position: relative; overflow: hidden; background: var(--tint); }
+.work-media img { width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .4s var(--ease-out); }
+.work-tile:first-child .work-media { flex: 1; min-height: 280px; }
+.work-tile:first-child .work-media img { position: absolute; inset: 0; aspect-ratio: auto; }
+@media (hover: hover) and (pointer: fine) { .work-tile:hover .work-media img { transform: scale(1.03); } }
+.sample-tag {
+  display: inline-block; background: #ffe14d; color: #1f1d33; font-size: 0.75rem; font-weight: 800;
+  letter-spacing: 0.02em; padding: 3px 8px; border-radius: 6px; vertical-align: middle; white-space: nowrap;
+}
+.work-media .sample-tag { position: absolute; top: 12px; left: 12px; }
+.review-card figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .work-tile figcaption { padding: 14px 18px; font-weight: 700; color: var(--indigo-deep); }
 
 /* Reviews */
@@ -403,8 +410,8 @@ mark.todo {
   }
   .work-grid::-webkit-scrollbar, .review-grid::-webkit-scrollbar { display: none; }
   .work-tile, .review-card { flex: 0 0 80%; scroll-snap-align: center; }
-  .work-tile:first-child .work-ph { min-height: 0; aspect-ratio: 4 / 3; }
-  .work-tile:not(:first-child) .work-ph { aspect-ratio: 4 / 3; }
+  .work-tile:first-child .work-media { min-height: 0; }
+  .work-media img, .work-tile:first-child .work-media img { position: static; aspect-ratio: 4 / 3; }
   .review-card:first-child { padding: 28px; }
   .review-card:first-child blockquote { font-size: 1.15rem; }
 

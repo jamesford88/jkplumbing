@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Sample illustration of a gas and water rough-in">
+  <rect width="800" height="450" fill="#f3efe8"/>
+  <!-- timber frame -->
+  <g fill="#d9b98a" stroke="#c19c68" stroke-width="3">
+    <rect x="60" y="0" width="34" height="450"/><rect x="260" y="0" width="34" height="450"/>
+    <rect x="460" y="0" width="34" height="450"/><rect x="660" y="0" width="34" height="450"/>
+    <rect x="0" y="210" width="800" height="28"/>
+  </g>
+  <!-- copper water lines -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 330H180V120H380" stroke="#c46b3c" stroke-width="16"/>
+    <path d="M0 370H220V160H380" stroke="#04aeec" stroke-width="16"/>
+    <path d="M380 120h20M380 160h20" stroke="#8a97a8" stroke-width="22"/>
+    <!-- gas line -->
+    <path d="M800 300H560V90" stroke="#f2b705" stroke-width="16"/>
+    <path d="M560 90v-20" stroke="#8a97a8" stroke-width="22"/>
+  </g>
+  <g fill="#8a97a8"><circle cx="180" cy="330" r="12"/><circle cx="180" cy="120" r="12"/><circle cx="220" cy="370" r="12"/><circle cx="220" cy="160" r="12"/><circle cx="560" cy="300" r="12"/></g>
+  <!-- clips -->
+  <g fill="#3d366a"><rect x="250" y="112" width="54" height="16" rx="4"/><rect x="250" y="152" width="54" height="16" rx="4"/><rect x="450" y="292" width="54" height="16" rx="4"/></g>
+  <!-- label -->
+  <rect x="590" y="140" width="120" height="44" rx="6" fill="#fff" stroke="#f2b705" stroke-width="3"/>
+  <text x="650" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#3d366a">GAS</text>
+</svg>

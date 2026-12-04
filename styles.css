@@ -265,6 +265,42 @@ svg.fill, .btn-call svg, .mobile-call svg { fill: currentColor; stroke: none; }
 .area-list li:first-child { background: var(--indigo); color: #fff; border-color: var(--indigo); }
 .todo-note { margin-bottom: 14px; }
 
+/* About */
+.about-inner { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(40px, 6vw, 88px); align-items: center; }
+.about-photo { position: relative; margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.about-photo img { width: 100%; height: auto; aspect-ratio: 5 / 6; object-fit: cover; }
+.about-photo .sample-tag { position: absolute; top: 14px; left: 14px; }
+.about-copy > p { max-width: 58ch; }
+.about-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 28px 0 20px; border-top: 1px solid var(--line); }
+.about-facts div { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.about-facts div:nth-child(odd) { padding-right: 20px; }
+.about-facts dt { font-size: 0.8rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+.about-facts dd { margin: 4px 0 0; font-weight: 700; color: var(--indigo-deep); }
+.about-note { font-size: 0.92rem; color: var(--muted); }
+
+/* FAQ */
+.faq-inner { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+.faq-head { position: sticky; top: 124px; }
+.hours { margin: 28px 0 0; padding: 22px 24px; background: var(--tint); border-radius: var(--radius); display: grid; gap: 12px; }
+.hours div { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.hours dt { font-weight: 700; color: var(--indigo-deep); }
+.hours dd { margin: 0; color: var(--muted); }
+.faq-list { border-top: 1px solid var(--line); }
+.faq-list details { border-bottom: 1px solid var(--line); }
+.faq-list summary {
+  list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px;
+  padding: 22px 0; font-weight: 700; font-size: 1.1rem; color: var(--indigo-deep);
+}
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after {
+  content: ""; flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--tint)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233d366a' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center / 16px no-repeat;
+  transition: transform .2s var(--ease-out), background-color .2s var(--ease-out);
+}
+.faq-list details[open] summary::after { transform: rotate(45deg); background-color: var(--blue-soft); }
+@media (hover: hover) and (pointer: fine) { .faq-list summary:hover { color: var(--blue-dark); } }
+.faq-list details p { margin: -6px 0 22px; color: var(--muted); max-width: 62ch; }
+
 /* CTA band */
 .cta-band { background-color: var(--blue-fill); background-image: linear-gradient(120deg, var(--blue-fill) 0%, #035b85 55%, var(--indigo) 120%); color: #fff; padding: 56px 0; }
 .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
@@ -343,6 +379,9 @@ mark.todo {
   .steps { grid-template-columns: 1fr; gap: 28px; }
   .steps::before { display: none; }
   .review-grid { grid-template-columns: 1fr; }
+  .about-inner, .faq-inner { grid-template-columns: 1fr; gap: 32px; }
+  .faq-head { position: static; }
+  .about-photo { max-width: 420px; }
   .review-card:first-child { grid-row: auto; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-about { grid-column: 1 / -1; }
@@ -418,6 +457,11 @@ mark.todo {
   .area-card { padding: 22px; }
   .area-list li { padding: 8px 14px; font-size: 0.95rem; }
 
+  .about-photo img { aspect-ratio: 1 / 1; object-position: center 45%; }
+  .about-facts { grid-template-columns: 1fr; }
+  .about-facts div:nth-child(odd) { padding-right: 0; }
+  .faq-list summary { font-size: 1rem; padding: 18px 0; }
+  .hours { padding: 18px; }
   .cta-band { padding: 40px 0; }
   .cta-inner .btn { width: 100%; }
 

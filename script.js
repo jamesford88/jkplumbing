@@ -98,7 +98,7 @@ if ("IntersectionObserver" in window && callBar && heroActions) {
 
 // Gentle fade-in as sections scroll into view (larger screens only).
 if ("IntersectionObserver" in window && window.matchMedia("(min-width: 641px)").matches) {
-  const items = document.querySelectorAll(".service-list li, .steps li, .work-tile, .review-card, .area-card, .section-head, .services-head");
+  const items = document.querySelectorAll(".service-list li, .steps li, .work-tile, .review-card, .area-card, .section-head, .services-head, .about-photo, .about-copy, .faq-head, .faq-list details");
   const observer = new IntersectionObserver((entries) => {
     for (const entry of entries) {
       if (entry.isIntersecting) {

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Sample placeholder for a photo of Jason">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5f7fe"/><stop offset="1" stop-color="#cfd8e8"/></linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <!-- van -->
+  <g transform="translate(250 360)">
+    <rect x="0" y="40" width="330" height="170" rx="18" fill="#ffffff"/>
+    <path d="M240 40h50a40 40 0 0 1 34 20l30 52v80H240z" fill="#f4f6fa"/>
+    <path d="M262 60h34l28 48h-62z" fill="#bfe5f7"/>
+    <rect x="0" y="150" width="354" height="20" fill="#3d366a"/>
+    <circle cx="70" cy="215" r="34" fill="#2a2550"/><circle cx="70" cy="215" r="14" fill="#8a97a8"/>
+    <circle cx="275" cy="215" r="34" fill="#2a2550"/><circle cx="275" cy="215" r="14" fill="#8a97a8"/>
+    <path d="M40 100c20-26 50-26 70 0" stroke="#04aeec" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M75 70c8 12 12 18 12 24a12 12 0 0 1-24 0c0-6 4-12 12-24z" fill="#04aeec"/>
+  </g>
+  <!-- person -->
+  <g transform="translate(70 170)">
+    <path d="M40 550V420c0-70 50-120 120-120s120 50 120 120v130z" fill="#3d366a"/>
+    <path d="M120 300l40 60 40-60" fill="#2a2550"/>
+    <rect x="135" y="250" width="50" height="60" rx="16" fill="#e7c3a3"/>
+    <circle cx="160" cy="200" r="72" fill="#f0cfae"/>
+    <path d="M86 186c0-50 34-80 74-80s74 30 74 80z" fill="#04aeec"/>
+    <path d="M220 176h46a8 8 0 0 1 0 16h-46z" fill="#0383b4"/>
+    <rect x="70" y="420" width="14" height="110" rx="7" fill="#2a2550"/>
+  </g>
+</svg>

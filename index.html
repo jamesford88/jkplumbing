@@ -54,9 +54,9 @@
       </a>
       <nav class="site-nav" aria-label="Main">
         <a href="#services">Services</a>
-        <a href="#how">How it works</a>
+        <a href="#about">About</a>
         <a href="#work">Our work</a>
-        <a href="#area">Service area</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
       <!-- PHONE: replace every tel: link and visible number -->
@@ -212,7 +212,29 @@
       </div>
     </section>
 
-    <section class="section" id="work" aria-labelledby="work-title">
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-inner">
+        <figure class="about-photo">
+          <!-- SAMPLE IMAGE: replace assets/samples/about.svg with a real photo of Jason (ideally with the van), then delete the tag -->
+          <img src="assets/samples/about.svg" width="600" height="720" alt="Sample placeholder for a photo of Jason" loading="lazy">
+          <span class="sample-tag">Sample image</span>
+        </figure>
+        <div class="about-copy">
+          <h2 id="about-title">G'day, I'm Jason</h2>
+          <p class="section-intro">J&amp;K Plumbing is my own business, based right here in Sunbury. When you call, you get me: the person who quotes the job, does the work and stands behind it.</p>
+          <p><mark class="todo">To add: a few lines about Jason. How long he's been plumbing, where he did his apprenticeship, what the J and K stand for, and what he enjoys about the work.</mark></p>
+          <dl class="about-facts">
+            <div><dt>Experience</dt><dd><mark class="todo">XX years</mark></dd></div>
+            <div><dt>Plumbing licence</dt><dd><mark class="todo">XXXXX</mark></dd></div>
+            <div><dt>Insurance</dt><dd><mark class="todo">Public liability, to confirm</mark></dd></div>
+            <div><dt>Workmanship</dt><dd><mark class="todo">Guarantee, to confirm</mark></dd></div>
+          </dl>
+          <p class="about-note">You can check any Victorian plumber's registration on the <a href="https://www.vba.vic.gov.au/tools/find-practitioner" rel="noopener" target="_blank">Building and Plumbing Commission practitioner search</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="work" aria-labelledby="work-title">
       <div class="container">
         <div class="section-head">
                     <h2 id="work-title">Recent jobs around Sunbury</h2>
@@ -247,7 +269,7 @@
       </div>
     </section>
 
-    <section class="section section-tint" id="reviews" aria-labelledby="reviews-title">
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
       <div class="container">
         <div class="section-head center">
                     <h2 id="reviews-title">What locals say</h2>
@@ -275,7 +297,7 @@
       </div>
     </section>
 
-    <section class="section" id="area" aria-labelledby="area-title">
+    <section class="section section-tint" id="area" aria-labelledby="area-title">
       <div class="container area-inner">
         <div>
                     <h2 id="area-title">Sunbury and surrounds</h2>
@@ -292,6 +314,50 @@
             <li>Gisborne</li>
             <li>Wildwood</li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-inner">
+        <div class="faq-head">
+          <h2 id="faq-title">Common questions</h2>
+          <p class="section-intro">Anything else? Give me a call or send a message.</p>
+          <dl class="hours">
+            <div><dt>Hours</dt><dd><mark class="todo">Mon to Fri, 7am to 4pm</mark></dd></div>
+            <div><dt>Saturday</dt><dd><mark class="todo">By appointment</mark></dd></div>
+            <div><dt>Urgent jobs</dt><dd><mark class="todo">To confirm</mark></dd></div>
+          </dl>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Do you charge a call-out fee?</summary>
+            <p><mark class="todo">To confirm: e.g. “No call-out fee for quotes in Sunbury” or “A $XX call-out fee applies, which comes off the job if you go ahead.”</mark></p>
+          </details>
+          <details>
+            <summary>How do you price jobs?</summary>
+            <p>You get a clear quote before any work starts, so you know the cost up front. <mark class="todo">To confirm: fixed price where possible, or an hourly rate of $XX plus parts for repairs.</mark></p>
+          </details>
+          <details>
+            <summary>Do you do emergency or after-hours work?</summary>
+            <p><mark class="todo">To confirm: e.g. “Yes, for existing customers and urgent leaks, call and I’ll do my best to get there” or “No, standard hours only.”</mark></p>
+          </details>
+          <details>
+            <summary>Which suburbs do you cover?</summary>
+            <p>Sunbury and nearby suburbs and towns, including Diggers Rest, Riddells Creek, Bulla, Gisborne and Wildwood. <mark class="todo">To confirm the list.</mark> Not sure if you're in the area? Just ask.</p>
+          </details>
+          <details>
+            <summary>Will I get a compliance certificate?</summary>
+            <p>Yes. In Victoria, licensed plumbers issue a compliance certificate for most plumbing and gas work, and you'll get one whenever it's required.</p>
+          </details>
+          <details>
+            <summary>How can I pay?</summary>
+            <p><mark class="todo">To confirm: e.g. bank transfer, card or cash. Payment due on completion.</mark></p>
+          </details>
+          <details>
+            <summary>Is your work guaranteed?</summary>
+            <p><mark class="todo">To confirm: e.g. “All workmanship is guaranteed for X years.”</mark></p>
+          </details>
         </div>
       </div>
     </section>
@@ -327,6 +393,10 @@
             <li>
               <span class="cd-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
               <div><span class="label">Based in</span><span class="value">Sunbury, VIC 3429</span></div>
+            </li>
+            <li>
+              <span class="cd-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <div><span class="label">Hours</span><span class="value"><mark class="todo">Mon to Fri, 7am to 4pm</mark></span></div>
             </li>
           </ul>
         </div>

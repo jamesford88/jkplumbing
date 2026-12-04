@@ -19,7 +19,7 @@ Text highlighted **yellow** is a placeholder that still needs real details. When
 - [ ] **Email:** replace `hello@example.com` in `index.html` and `script.js`
 - [ ] **Quote form:** create a free form endpoint (e.g. Formspree) and put its URL in `formEndpoint` in `script.js`. Until then, the form opens the visitor's email app
 - [ ] **Service area:** confirm the suburb list in the "Service area" section, then remove the yellow note
-- [ ] **Licence:** add the VBA plumbing registration number in the footer (`XXXXX`)
+- [ ] **Licence:** add his plumbing registration or licence number (top bar, hero card and footer: `XXXXX`). Victorian plumbers are now registered with the Building and Plumbing Commission (BPC), which replaced the VBA on 1 July 2025
 - [ ] **Photos:** replace the sample illustrations in `assets/samples/` with real job photos (keep the same file names, or update the `src` in `index.html`), then delete each "Sample image" tag
 - [ ] **Reviews:** the three reviews are **samples** tagged "Sample review, replace". Swap in real reviews (with the customer's permission, e.g. from Google or Facebook) and delete the tags. Never publish the samples as if they were real: fake reviews break Australian Consumer Law
 - [ ] **Domain:** see [HOSTING.md](HOSTING.md)
